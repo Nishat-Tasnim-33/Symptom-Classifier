@@ -1,0 +1,13 @@
+              precision    recall  f1-score   support
+
+ common_cold       0.85      0.79      0.82        80
+     covid19       0.74      0.82      0.78        80
+      dengue       0.81      0.78      0.79        80
+         flu       0.71      0.75      0.73        80
+    migraine       0.84      0.80      0.82        80
+
+    accuracy                           0.79       400
+   macro avg       0.79      0.79      0.79       400
+weighted avg       0.79      0.79      0.79       400
+
+saved confusion_matrix.png
